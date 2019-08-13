@@ -1,4 +1,4 @@
-# Can this module parse and operate requests proxied in CONNECT tunnel?
+## Can this module parse and operate requests proxied in CONNECT tunnel?
 
 No. For more details see:
 
@@ -7,14 +7,18 @@ No. For more details see:
 * [Can this module get data of proxied SSL stream](https://github.com/chobits/ngx_http_proxy_connect_module/issues/93)
 * 
 
-# What's the difference between proxy_pass and proxy_connect_address?
+## What's the usage of this module?
+
+* [What functions does this module implement? ](https://github.com/chobits/ngx_http_proxy_connect_module/issues/78)
+* [What's the difference between proxy_pass and proxy_connect_address?](https://github.com/chobits/ngx_http_proxy_connect_module/issues/84)
+* [README.md/usage](https://github.com/chobits/ngx_http_proxy_connect_module#name)
 
 * See https://github.com/chobits/ngx_http_proxy_connect_module/issues/84
 
-# Is it possible to support verification of client certificates? 
+## Is it possible to support verification of client certificates? 
 
 * See https://github.com/chobits/ngx_http_proxy_connect_module/issues/81
 
-# What's the meaning of error log "[proxy_connect] upstream timed out"?
+## What's the meaning of error log "[proxy_connect] upstream timed out"?
 
 * See https://github.com/chobits/ngx_http_proxy_connect_module/issues/72#issuecomment-519760138
