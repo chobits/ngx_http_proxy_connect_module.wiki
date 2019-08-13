@@ -5,7 +5,6 @@ No. For more details see:
 * [Does this module support configuring location rules to map local directories?](https://github.com/chobits/ngx_http_proxy_connect_module/issues/123#issuecomment-520668898)
 * [Can this module intercept errors with error_page?](https://github.com/chobits/ngx_http_proxy_connect_module/issues/108)
 * [Can this module get data of proxied SSL stream](https://github.com/chobits/ngx_http_proxy_connect_module/issues/93)
-* 
 
 ## What's the usage of this module?
 
