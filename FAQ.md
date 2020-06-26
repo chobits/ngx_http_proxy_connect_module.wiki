@@ -19,3 +19,7 @@ No. For more details see:
 ## What's the meaning of error log "[proxy_connect] upstream timed out"?
 
 * See https://github.com/chobits/ngx_http_proxy_connect_module/issues/72#issuecomment-519760138
+
+## How to solve failure of `proxy_connect_bind <IPv4>;` with backend server IPv6 address?
+
+* See https://github.com/chobits/ngx_http_proxy_connect_module/issues/147#issuecomment-631858038
