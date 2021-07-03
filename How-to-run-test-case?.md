@@ -2,7 +2,7 @@
 
 This is an informal wiki page, just used to record the test methods of the developer Xiaochen. However, this page may help those who want to redevelop and test this project.
 
-Test nginx and ngx_http_proxy_connect_module in ubuntu 20. which is installed in Windows 10 - WSL 1.0.
+Test nginx and ngx_http_proxy_connect_module in ubuntu 20.04 which is installed in Windows 10 - WSL 1.0.
 
 # ENV for ubuntu
 
