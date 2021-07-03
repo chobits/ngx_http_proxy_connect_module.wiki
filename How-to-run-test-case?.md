@@ -61,13 +61,86 @@ prove -v -I $nginx_tests_lib_path  $proxy_connect_test_cases
 ERROR:
 ...Can't locate Net/DNS/Nameserver.pm in @INC (you may need to install the Net::DNS::Nameserver module) ...
 
-WINDOWS-V0HQ9PG pc $  perl -MCPAN -e "install Net::DNS"
-
+WINDOWS-V0HQ9PG pc $  sudo perl -MCPAN -e "install Net::DNS::Nameserver"
 ```
 
 * run test case
 
 ```
+
+WINDOWS-V0HQ9PG pc $ sh ngx_http_proxy_connect_module/t/runtest.sh
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect.t ....................
++ test_enable_rewrite_phase: 1
++ DNS server: try to bind server port: 18085
++ DNS server: daemon pid: 10854
++ DNS server: working
+ok 1 - 200 Connection Established
+ok 2 - 200 Connection Established server name
+ok 3 - 200 Connection Established server name
+ok 4 - 200 Connection Established server name
+ok 5 - 200 Connection Established not allowed port
+ok 6 - Get method: proxy_pass
+ok 7 - Get method: return 200
+ok 8 - forbid CONNECT request without proxy_connect command enabled
+ok 9 - proxy_remote_address supports dynamic domain resovling
+ok 10 - set remote address
+ok 11 - set local address and remote address
+ok 12 - $connect_host, $connect_port, $connect_addr
+ok 13 - dns resolver fail
+ok 14 - skip proxy connect module without rewrite phase enabled
+ok 15 - skip proxy connect module without rewrite phase enabled: if/return
+ok 16 - 200 for default root directive without location {}
+ok 17 - 404 for default root directive without location {}
+ok 18 - nothing changed with CONNECT response
+ok 19 - get default CONNECT response
+ok 20 - added header "Foo: bar" to CONNECT response
+ok 21 - change CONNECT response status
+ok 22 - added header "Foo: bar" to CONNECT response
++ DNS server: stop
+1..22
+        (in cleanup)    (in cleanup)  at /usr/share/perl/5.30/Test2/API.pm line 174 during global destruction.
+ok
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect_lua.t ................
+1..0 # SKIP no lua available
+skipped: no lua available
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect_resolve_variables.t ..
++ test_enable_rewrite_phase: 1
++ DNS server: try to bind server port: 18085
++ DNS server: daemon pid: 10873
++ DNS server: working
+ok 1 - connect timed out log: get $var & status=504 # TODO # This case will pass, if connecting 8.8.8.8 timed out.
+ok 2 - connect timed out error log # TODO # This case will pass, if connecting 8.8.8.8 timed out.
+ok 3 - For GET request, both $proxy_connect_resolve_time & $proxy_connect_connect_time are empty string
+ok 4 - For CONNECT request, test both $proxy_connect_resolve_time & $proxy_connect_connect_time
+ok 5 - For CONNECT request, test both $proxy_connect_resolve_time & $proxy_connect_connect_time
+ok 6 - test error.log for 502 respsone
++ DNS server: stop
+1..6
+        (in cleanup)    (in cleanup)  at /usr/share/perl/5.30/Test2/API.pm line 174 during global destruction.
+ok
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect_timeout.t ............
++ test_enable_rewrite_phase: 1
++ DNS server: try to bind server port: 18085
++ DNS server: daemon pid: 10880
++ DNS server: working
+ok 1 - connect timed out: set $var # TODO # This case will pass, if connecting 8.8.8.8 timed out.
+ok 2 - connect timed out log: get $var & status=504 # TODO # This case will pass, if connecting 8.8.8.8 timed out.
+ok 3 - connect timed out error log # TODO # This case will pass, if connecting 8.8.8.8 timed out.
+ok 4 - connect timed out log: get $var
+ok 5 - connect/send/read timed out log: get $var
++ DNS server: stop
+1..5
+        (in cleanup)    (in cleanup)  at /usr/share/perl/5.30/Test2/API.pm line 174 during global destruction.
+ok
+All tests successful.
+
+Test Summary Report
+-------------------
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect_resolve_variables.t (Wstat: 0 Tests: 6 Failed: 0)
+  TODO passed:   1-2
+/home/xiaochen/pc/ngx_http_proxy_connect_module/t/http_proxy_connect_timeout.t          (Wstat: 0 Tests: 5 Failed: 0)
+  TODO passed:   1-3
+Files=4, Tests=33,  4 wallclock secs ( 0.05 usr  0.11 sys +  0.51 cusr  2.14 csys =  2.81 CPU)
 ```
 
 
