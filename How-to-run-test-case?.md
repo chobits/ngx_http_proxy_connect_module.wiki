@@ -23,11 +23,25 @@ then:
 $ sudo apt-get install libpcre3-dev
 ```
 
-# My private configure & make options:
+* for libluajit and lua-nginx-module
 
 ```
-WINDOWS-V0HQ9PG pc $ ./configure --add-module=../ngx_http_proxy_connect_module/ --add-module=../lua-nginx-module/
-WINDOWS-V0HQ9PG pc $ make -j
+$ sudo apt install libluajit-5.1-dev
+```
+
+* My private configure & make options:
+
+```
+$ cat genmake.sh
+# for ubuntu libluajit-5.1-dev package
+export LUAJIT_LIB=/usr/lib/x86_64-linux-gnu/
+export LUAJIT_INC=/usr/include/luajit-2.1/
+# configure option
+./configure --add-module=../ngx_http_proxy_connect_module/ --add-module=../lua-nginx-module/
+# compile
+make -j
+
+$ sh genmake.sh
 ```
 
 # ENV for nginx test
