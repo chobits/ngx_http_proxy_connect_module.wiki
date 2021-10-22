@@ -29,6 +29,12 @@ $ sudo apt-get install libpcre3-dev
 $ sudo apt install libluajit-5.1-dev
 ```
 
+* for openssl devel package
+
+```
+$ sudo apt-get install libssl-dev
+```
+
 * My private configure & make options:
 
 ```
