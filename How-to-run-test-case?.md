@@ -176,7 +176,9 @@ Files=4, Tests=33,  4 wallclock secs ( 0.05 usr  0.11 sys +  0.51 cusr  2.14 csy
 
 * no resty.core found
 
-It's hard to install lua-nginx-module with officiall nginx now(2021/10/22), we should install https://github.com/openresty/lua-resty-core and https://github.com/openresty/lua-resty-lrucache, and then fix its path for lua-nginx-module.
+It's hard to install lua-nginx-module with officiall nginx now(2021/10/22), we should install https://github.com/openresty/lua-resty-core and https://github.com/openresty/lua-resty-lrucache, and then fix its path for lua-nginx-module. I dont find good way to fix the path problem, I installed (make install) the lua-resty-core and lua-resty-lrucache, then move them from default path to the right path of error log manually. 
+
+Error log is as following:
 
 ```
 $ sh ngx_http_proxy_connect_module/t/runtest.sh
