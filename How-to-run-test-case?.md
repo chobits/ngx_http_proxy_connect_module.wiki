@@ -23,6 +23,13 @@ then:
 $ sudo apt-get install libpcre3-dev
 ```
 
+# My private configure & make options:
+
+```
+WINDOWS-V0HQ9PG pc $ ./configure --add-module=../ngx_http_proxy_connect_module/ --add-module=../lua-nginx-module/
+WINDOWS-V0HQ9PG pc $ make -j
+```
+
 # ENV for nginx test
 
 ```
