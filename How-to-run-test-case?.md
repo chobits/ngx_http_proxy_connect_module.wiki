@@ -172,5 +172,18 @@ Files=4, Tests=33,  4 wallclock secs ( 0.05 usr  0.11 sys +  0.51 cusr  2.14 csy
 ```
 
 
+# some errors for running test case and how to resolve
 
+* no resty.core, see https://github.com/openresty/lua-nginx-module/issues/1509#issuecomment-486122328
+
+```
+$ sh ngx_http_proxy_connect_module/t/runtest.sh
+/home/xiaochen/work/ngx_http_proxy_connect_module/t/http_proxy_connect.t .................... nginx: [alert] detected a LuaJIT version which is not OpenResty's; many optimizations will be disabled and performance will be compromised (see https://github.com/openresty/luajit2 for OpenResty's LuaJIT or, even better, consider using the OpenResty releases from https://openresty.org/en/download.html)
+nginx: [alert] failed to load the 'resty.core' module (https://github.com/openresty/lua-resty-core); ensure you are using an OpenResty release from https://openresty.org/en/download.html (reason: module 'resty.core' not found:
+        no field package.preload['resty.core']
+        no file './resty/core.lua'
+        ...
+        no file '/usr/local/lib/lua/5.1/loadall.so') in /tmp/nginx-test-FJtLWzxKwP/nginx.conf:91
+
+```
 
