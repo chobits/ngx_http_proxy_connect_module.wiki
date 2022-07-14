@@ -55,7 +55,7 @@ DESKTOP-CQEO1JN openresty-1.21.4.1 $ make install
 
 # run test case
 
-* fix binary patch
+* fix tested nginx binary path
 
 ```
 DESKTOP-CQEO1JN openresty-1.21.4.1 $ cd ../ngx_http_proxy_connect_module/
