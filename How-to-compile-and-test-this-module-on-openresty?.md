@@ -47,7 +47,7 @@ make[1]: Leaving directory '/home/xiaochen/work/openresty-1.21.4.1/build/nginx-1
 
 # install
 
-*!!! You must install currensty resty.core from openresty to local source, otherwise the nginx binary will report error when you run test case.
+*!!! You must install currensty resty.core from openresty to local `/usr/local/openresty/`, otherwise the nginx binary will report error when you run test case.
 
 ```
 DESKTOP-CQEO1JN openresty-1.21.4.1 $ make install
