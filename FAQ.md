@@ -23,3 +23,7 @@ No. For more details see:
 ## How to solve failure of `proxy_connect_bind <IPv4>;` with backend server IPv6 address?
 
 * See https://github.com/chobits/ngx_http_proxy_connect_module/issues/147#issuecomment-631858038
+
+## 400 Bad request.
+
+https://github.com/chobits/ngx_http_proxy_connect_module/issues/136#issuecomment-1264290051
