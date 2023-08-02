@@ -6,7 +6,7 @@ No. For more details see:
 * [Can this module intercept errors with error_page?](https://github.com/chobits/ngx_http_proxy_connect_module/issues/108)
 * [Can this module get data of proxied SSL stream?](https://github.com/chobits/ngx_http_proxy_connect_module/issues/93)
 
-No for this module, but you can add an nginx proxy between your proxy_connect server and backend server to do this:
+No for this module, but you can add an nginx proxy between your proxy_connect server and the backend server to do this:
 
 * https://github.com/chobits/ngx_http_proxy_connect_module/issues/282#issuecomment-1661927820
 
